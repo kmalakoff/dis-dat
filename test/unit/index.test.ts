@@ -3,7 +3,7 @@ import type { DisDatResult } from 'dis-dat';
 import disDat from 'dis-dat';
 import isVersion from 'is-version';
 import Pinkie from 'pinkie-promise';
-import getLines from '../lib/getLines.ts';
+import getLines from '../lib/get-lines.ts';
 
 function isError(obj: unknown) {
   return Object.prototype.toString.call(obj) === '[object Error]';
